@@ -1,2 +1,2 @@
 # GirlsConnect-TSH
-Access the Website through this URL, [https://s.dhshpatel.ca/GirlsConnect-TSH/GirlsConnect/](url) on a new open tab
+Copy this URL and paste it into a new tab, [https://s.dhshpatel.ca/GirlsConnect-TSH/GirlsConnect/](url) 
